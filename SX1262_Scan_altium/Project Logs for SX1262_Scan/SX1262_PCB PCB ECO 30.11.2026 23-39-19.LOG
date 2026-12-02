@@ -1,0 +1,18 @@
+Removed Pin From Net: NetName=3.3 V Pin=U1-7
+Change Component Description : Designator=D8 Old Description=TLMY1100-GS15 Led, Yellow, 80Mcd, 589Nm, 0603 Rohs Compliant: Yes New Description=TLMY1100-GS15 Led, Yellow, 80Mcd, 589Nm, 0603 Rohs Compliant: Yes |Vishay TLMY1100-GS15
+Change Component Description : Designator=D9 Old Description=TLMY1100-GS15 Led, Yellow, 80Mcd, 589Nm, 0603 Rohs Compliant: Yes New Description=TLMY1100-GS15 Led, Yellow, 80Mcd, 589Nm, 0603 Rohs Compliant: Yes |Vishay TLMY1100-GS15
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=GND Pin=C7-1
+Added Pin To Net: NetName=GND Pin=C22-1
+Added Pin To Net: NetName=GND Pin=C23-1
+Added Pin To Net: NetName=GND Pin=C24-1
+Added Pin To Net: NetName=LED VCC Pin=C31-2
+Added Pin To Net: NetName=LED VCC Pin=D8-1
+Added Pin To Net: NetName=NetD8_2 Pin=R23-2
+Added Pin To Net: NetName=NetBut1_2 Pin=U1-7
+Added Pin To Net: NetName=NetD8_2 Pin=U5-1
+Added Pin To Net: NetName=NetC7_2 Pin=Y1-1
+Added Pin To Net: NetName=NetC4_2 Pin=Y1-2
+Change Net Name : Old Net Name=LED VCC New Net Name=LED_VCC
+Change Net Name : Old Net Name=NetBut1_2 New Net Name=NRST
+Added Rule: Name=Schematic Supply Nets_3

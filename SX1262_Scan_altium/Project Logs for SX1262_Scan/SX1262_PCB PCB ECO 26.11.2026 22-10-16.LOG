@@ -1,0 +1,13 @@
+Added Component: Designator=X1(TC1113MA)
+Add component (AddParameter): Name = "Datasheet Link"; Value = "TC1-1-13MA+"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Geometry.Height"; Value = "4.06mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Name"; Value = "Mini-Circuits"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer_Part_Number"; Value = "TC1-1-13MA+"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Part Number"; Value = "139-TC1-1-13MA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mouser Price/Stock"; Value = "https://www.mouser.co.uk/ProductDetail/Mini-Circuits/TC1-1-13MA%2b?qs=xZ%2FP%252Ba9zWqaQyucfPXsKqA%3D%3D"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetR12_2 Pin=X1-1
+Added Pin To Net: NetName=GND Pin=X1-2
+Added Pin To Net: NetName=NetR16_2 Pin=X1-3
+Added Pin To Net: NetName=GND Pin=X1-4
+Added Pin To Net: NetName=NetR15_1 Pin=X1-6
+Added Member To Class: ClassName=U_LoRa Member=Component X1 TC1-1-13MA+
