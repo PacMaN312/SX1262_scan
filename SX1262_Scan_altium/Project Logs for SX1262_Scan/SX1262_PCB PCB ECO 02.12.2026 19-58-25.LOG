@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=MISO Pin=J3-3
+Removed Pin From Net: NetName=MOSI Pin=J3-4
+Added Pin To Net: NetName=MOSI Pin=J3-3
+Added Pin To Net: NetName=MISO Pin=J3-4
+Added Member To Class: ClassName=U_Power Member=Component P1 GRPB041VWVN-RC
+Added Member To Class: ClassName=U_LoRa Member=Component R14 0
+Added Member To Class: ClassName=U_LoRa Member=Component R15 0
+Added Member To Class: ClassName=U_LoRa Member=Component R16 0
+Added Member To Class: ClassName=U_LoRa Member=Component R17 0
