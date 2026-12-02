@@ -338,6 +338,23 @@ DItemRevisionGUID=
 GenerateClassCluster=0
 DocumentUniqueId=SLPBWCOK
 
+[Document18]
+DocumentPath=lib\new_pin.IntLib
+AnnotationEnabled=1
+AnnotateStartValue=1
+AnnotationIndexControlEnabled=0
+AnnotateSuffix=
+AnnotateScope=All
+AnnotateOrder=-1
+DoLibraryUpdate=1
+DoDatabaseUpdate=1
+ClassGenCCAutoEnabled=1
+ClassGenCCAutoRoomEnabled=0
+ClassGenNCAutoScope=None
+DItemRevisionGUID=
+GenerateClassCluster=0
+DocumentUniqueId=
+
 [GeneratedDocument1]
 DocumentPath=Project Outputs for SX1262_Scan\Design Rule Check - SX1262_PCB.html
 DItemRevisionGUID=
