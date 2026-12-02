@@ -1,7 +1,7 @@
 Protel Design System Design Rule Check
 PCB File : C:\Users\Asus\Documents\GitHub\SX1262_scan\SX1262_Scan_altium\SX1262_PCB.PcbDoc
 Date     : 02.12.2026
-Time     : 23:12:23
+Time     : 23:34:28
 
 Processing Rule : Clearance Constraint (Gap=0.25mm) (InNetClass('RF50')),(InPolygon)
 Rule Violations :0
@@ -41,8 +41,8 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net GND Between Pad R26-1(20.701mm,8.062mm) on Bottom Layer 1 And Pad C15-1(21.082mm,4.278mm) on Top Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad C29-1(28.916mm,3.937mm) on Bottom Layer 1 And Pad C16-1(30.226mm,4.238mm) on Top Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad C16-1(30.226mm,4.238mm) on Top Layer 1 And Pad U4-2(32.893mm,3.853mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C31-1(37.719mm,5.414mm) on Bottom Layer 1 And Pad C17-1(39.37mm,4.278mm) on Top Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad D2-3(36.645mm,3.09mm) on Top Layer 1 [Unplated] And Pad C17-1(39.37mm,4.278mm) on Top Layer 1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C17-1(39.37mm,4.278mm) on Top Layer 1 And Pad U5-2(42.137mm,5.08mm) on Bottom Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad C18-1(2.667mm,4.024mm) on Top Layer 1 And Pad C35-1(4.953mm,5.802mm) on Bottom Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad C20-1(39.829mm,42.545mm) on Top Layer 1 And Pad C19-1(39.829mm,43.561mm) on Top Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad C26-1(38.481mm,43.336mm) on Top Layer 1 And Pad C19-1(39.829mm,43.561mm) on Top Layer 1 
@@ -55,12 +55,13 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net GND Between Pad C26-1(38.481mm,43.336mm) on Top Layer 1 And Pad C25-1(38.862mm,45.241mm) on Top Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad R20-2(37.211mm,45.266mm) on Top Layer 1 And Pad C25-1(38.862mm,45.241mm) on Top Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad C25-1(38.862mm,45.241mm) on Top Layer 1 And Pad U3-2(41.287mm,45.172mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C28-1(35.346mm,8.001mm) on Bottom Layer 1 And Pad C31-1(37.719mm,5.414mm) on Bottom Layer 1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad C28-1(35.346mm,8.001mm) on Bottom Layer 1 And Pad C31-1(37.084mm,5.715mm) on Bottom Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad D3-3(27.501mm,3.09mm) on Top Layer 1 [Unplated] And Pad C29-1(28.916mm,3.937mm) on Bottom Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad D1-3(45.778mm,3.09mm) on Top Layer 1 [Unplated] And Pad C30-1(46.482mm,6.444mm) on Bottom Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad C30-1(46.482mm,6.444mm) on Bottom Layer 1 And Pad P1-4(51.562mm,6.223mm) on Multi-Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad R24-1(43.434mm,9.017mm) on Bottom Layer 1 And Pad C30-1(46.482mm,6.444mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C31-1(37.719mm,5.414mm) on Bottom Layer 1 And Pad U5-2(42.137mm,5.08mm) on Bottom Layer 1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad D2-3(36.645mm,3.09mm) on Top Layer 1 [Unplated] And Pad C31-1(37.084mm,5.715mm) on Bottom Layer 1 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad U4-2(32.893mm,3.853mm) on Bottom Layer 1 And Pad C31-1(37.084mm,5.715mm) on Bottom Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad R26-1(20.701mm,8.062mm) on Bottom Layer 1 And Pad C32-2(22.733mm,10.374mm) on Bottom Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad C33-2(6.477mm,11.597mm) on Bottom Layer 1 And Pad R27-1(7.62mm,14.61mm) on Bottom Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad R28-2(3.49mm,9.271mm) on Bottom Layer 1 And Pad C35-1(4.953mm,5.802mm) on Bottom Layer 1 
@@ -72,14 +73,13 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net GND Between Pad U1-47(31.456mm,17.477mm) on Top Layer 1 And Pad C8-2(33.528mm,15.748mm) on Top Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad C9-2(23.495mm,17.105mm) on Top Layer 1 And Pad U1-35(25.181mm,19.252mm) on Top Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad U2-1(21.143mm,16.334mm) on Top Layer 1 And Pad C9-2(23.495mm,17.105mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U4-2(32.893mm,3.853mm) on Bottom Layer 1 And Pad D2-3(36.645mm,3.09mm) on Top Layer 1 [Unplated] 
    Violation between Un-Routed Net Constraint: Net GND Between Via (8.509mm,49.744mm) from Top Layer 1 to Bottom Layer 1 And Pad D6-2(9.854mm,47.625mm) on Top Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad D7-2(13.97mm,29.412mm) on Bottom Layer 1 And Pad J1-1(15.875mm,34.671mm) on Multi-Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad R22-1(11.303mm,25.974mm) on Bottom Layer 1 And Pad D7-2(13.97mm,29.412mm) on Bottom Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad J2-1(15.748mm,38.989mm) on Multi-Layer And Pad J1-1(15.875mm,34.671mm) on Multi-Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Via (13.589mm,49.363mm) from Top Layer 1 to Bottom Layer 1 And Pad J2-1(15.748mm,38.989mm) on Multi-Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad S2-3(56.475mm,10.023mm) on Multi-Layer And Pad J4-1(62.992mm,10.795mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R27-1(7.62mm,14.61mm) on Bottom Layer 1 And Pad NTC1-1(12.319mm,12.573mm) on Multi-Layer 
+   Violation between Un-Routed Net Constraint: Net GND Between Pad R27-1(7.62mm,14.61mm) on Bottom Layer 1 And Pad NTC1-1(11.557mm,14.097mm) on Multi-Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad P1-4(51.562mm,6.223mm) on Multi-Layer And Pad S2-3(56.475mm,10.023mm) on Multi-Layer 
    Violation between Un-Routed Net Constraint: Net GND Between Pad R12-1(20.32mm,47.679mm) on Top Layer 1 And Pad R13-2(24.638mm,47.679mm) on Top Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Pad R13-2(24.638mm,47.679mm) on Top Layer 1 And Pad X1-4(27.559mm,46.101mm) on Top Layer 1 [Unplated] 
@@ -112,9 +112,8 @@ Processing Rule : Un-Routed Net Constraint ( (All) )
    Violation between Un-Routed Net Constraint: Net GND Between Pad USB1-GND(7.366mm,18.656mm) on Bottom Layer 1 [Unplated] And Pad USB1-GND(7.366mm,24.976mm) on Bottom Layer 1 [Unplated] 
    Violation between Un-Routed Net Constraint: Net GND Between Pad X1-4(27.559mm,46.101mm) on Top Layer 1 [Unplated] And Pad X1-2(30.739mm,47.371mm) on Top Layer 1 [Unplated] 
    Violation between Un-Routed Net Constraint: Net GND Between Pad Y2-GND(43.139mm,43.434mm) on Top Layer 1 And Pad Y2-GND(45.314mm,41.634mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net 3.3 V Between Track (19.304mm,29.403mm)(19.304mm,29.427mm) on Top Layer 1 And Track (25.988mm,27.128mm)(25.988mm,27.178mm) on Top Layer 1 
    Violation between Un-Routed Net Constraint: Net GND Between Via (8.509mm,52.03mm) from Top Layer 1 to Bottom Layer 1 And Via (13.081mm,52.03mm) from Top Layer 1 to Bottom Layer 1 
-Rule Violations :101
+Rule Violations :100
 
 Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
 Rule Violations :0
@@ -147,49 +146,10 @@ Processing Rule : Minimum Solder Mask Sliver (Gap=0.1mm) (All),(All)
 Rule Violations :0
 
 Processing Rule : Silk To Solder Mask (Clearance=0.1mm) (IsPad),(All)
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Arc (38.266mm,4.064mm) on Bottom Overlay And Pad C31-2(37.719mm,4.064mm) on Bottom Layer 1 [Bottom Overlay] to [Bottom Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Arc (41.002mm,4.13mm) on Bottom Overlay And Pad D8-2(40.566mm,4.064mm) on Bottom Layer 1 [Bottom Overlay] to [Bottom Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Pad C1-1(31.369mm,28.789mm) on Top Layer 1 And Text "C3" (31.854mm,28.153mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Pad C31-1(37.719mm,5.414mm) on Bottom Layer 1 And Text "D8" (38.557mm,5.232mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Pad C32-1(22.733mm,11.724mm) on Bottom Layer 1 And Text "R25" (22.136mm,11.862mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Pad C35-1(4.953mm,5.802mm) on Bottom Layer 1 And Text "D9" (5.613mm,5.766mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Pad D8-2(40.566mm,4.064mm) on Bottom Layer 1 And Text "L2" (40.767mm,3.759mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Pad R23-1(41.722mm,7.493mm) on Bottom Layer 1 And Text "U5" (41.351mm,7.366mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Pad R23-2(40.32mm,7.493mm) on Bottom Layer 1 And Text "U5" (41.351mm,7.366mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.036mm < 0.1mm) Between Pad R25-1(19.365mm,11.684mm) on Bottom Layer 1 And Text "R26" (20.523mm,10.833mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.036mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.037mm < 0.1mm) Between Pad R25-2(20.767mm,11.684mm) on Bottom Layer 1 And Text "R26" (20.523mm,10.833mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.037mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.082mm < 0.1mm) Between Pad R28-1(4.892mm,9.271mm) on Bottom Layer 1 And Text "C35" (5.004mm,8.369mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.082mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Pad U1-41(28.456mm,17.477mm) on Top Layer 1 And Text "R8" (28.219mm,16.993mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.07mm < 0.1mm) Between Pad U1-42(28.956mm,17.477mm) on Top Layer 1 And Text "R8" (28.219mm,16.993mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.07mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Pad U4-3(31.943mm,3.853mm) on Bottom Layer 1 And Text "C29" (31.483mm,3.886mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Pad U5-4(44.477mm,6.03mm) on Bottom Layer 1 And Text "R24" (43.612mm,6.246mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (Collision < 0.1mm) Between Pad X2-1(15.621mm,11.684mm) on Bottom Layer 1 And Track (13.589mm,11.303mm)(13.589mm,13.843mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]
-   Violation between Silk To Solder Mask Clearance Constraint: (0.003mm < 0.1mm) Between Pad X2-1(15.621mm,11.684mm) on Bottom Layer 1 And Track (8.509mm,11.303mm)(13.589mm,11.303mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.003mm]
-Rule Violations :18
+Rule Violations :0
 
 Processing Rule : Silk to Silk (Clearance=0.254mm) (All),(All)
-   Violation between Silk To Silk Clearance Constraint: (0.203mm < 0.254mm) Between Arc (12.129mm,6.59mm) on Top Overlay And Text "C14" (11.151mm,6.807mm) on Top Overlay Silk Text to Silk Clearance [0.203mm]
-   Violation between Silk To Silk Clearance Constraint: (0.219mm < 0.254mm) Between Arc (12.129mm,6.59mm) on Top Overlay And Text "C14" (11.151mm,6.807mm) on Top Overlay Silk Text to Silk Clearance [0.219mm]
-   Violation between Silk To Silk Clearance Constraint: (0.213mm < 0.254mm) Between Arc (2.999mm,6.59mm) on Top Overlay And Text "C18" (1.88mm,6.579mm) on Top Overlay Silk Text to Silk Clearance [0.213mm]
-   Violation between Silk To Silk Clearance Constraint: (0.219mm < 0.254mm) Between Arc (21.251mm,6.59mm) on Top Overlay And Text "C15" (20.295mm,6.833mm) on Top Overlay Silk Text to Silk Clearance [0.219mm]
-   Violation between Silk To Silk Clearance Constraint: (0.23mm < 0.254mm) Between Arc (21.251mm,6.59mm) on Top Overlay And Text "C15" (20.295mm,6.833mm) on Top Overlay Silk Text to Silk Clearance [0.23mm]
-   Violation between Silk To Silk Clearance Constraint: (0.225mm < 0.254mm) Between Arc (22.018mm,16.334mm) on Top Overlay And Text "C12" (21.895mm,15.519mm) on Top Overlay Silk Text to Silk Clearance [0.225mm]
-   Violation between Silk To Silk Clearance Constraint: (0.196mm < 0.254mm) Between Arc (30.395mm,6.59mm) on Top Overlay And Text "C16" (29.439mm,6.807mm) on Top Overlay Silk Text to Silk Clearance [0.196mm]
-   Violation between Silk To Silk Clearance Constraint: (0.208mm < 0.254mm) Between Arc (30.395mm,6.59mm) on Top Overlay And Text "C16" (29.439mm,6.807mm) on Top Overlay Silk Text to Silk Clearance [0.208mm]
-   Violation between Silk To Silk Clearance Constraint: (0.038mm < 0.254mm) Between Arc (41.002mm,4.13mm) on Bottom Overlay And Text "L2" (40.767mm,3.759mm) on Bottom Overlay Silk Text to Silk Clearance [0.038mm]
-   Violation between Silk To Silk Clearance Constraint: (0.133mm < 0.254mm) Between Text "C11" (35.693mm,27.264mm) on Top Overlay And Track (36.703mm,9.418mm)(36.703mm,42.418mm) on Top Overlay Silk Text to Silk Clearance [0.133mm]
-   Violation between Silk To Silk Clearance Constraint: (0.179mm < 0.254mm) Between Text "C12" (21.895mm,15.519mm) on Top Overlay And Track (18.643mm,15.359mm)(21.743mm,15.359mm) on Top Overlay Silk Text to Silk Clearance [0.179mm]
-   Violation between Silk To Silk Clearance Constraint: (0.179mm < 0.254mm) Between Text "C12" (21.895mm,15.519mm) on Top Overlay And Track (21.743mm,14.359mm)(21.743mm,15.359mm) on Top Overlay Silk Text to Silk Clearance [0.179mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "C13" (3.734mm,9.423mm) on Top Overlay And Track (1.703mm,9.418mm)(36.703mm,9.418mm) on Top Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (0.185mm < 0.254mm) Between Text "C29" (31.483mm,3.886mm) on Bottom Overlay And Track (31.193mm,3.553mm)(31.193mm,6.353mm) on Bottom Overlay Silk Text to Silk Clearance [0.185mm]
-   Violation between Silk To Silk Clearance Constraint: (0.113mm < 0.254mm) Between Text "C33" (6.528mm,12.814mm) on Bottom Overlay And Track (6.741mm,12.705mm)(6.741mm,15.113mm) on Bottom Overlay Silk Text to Silk Clearance [0.113mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "C35" (5.004mm,8.369mm) on Bottom Overlay And Track (2.987mm,8.392mm)(5.395mm,8.392mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "NTC1" (9.525mm,14.427mm) on Bottom Overlay And Track (8.499mm,12.705mm)(8.499mm,15.113mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "R26" (20.523mm,10.833mm) on Bottom Overlay And Track (18.862mm,10.805mm)(21.27mm,10.805mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (0.13mm < 0.254mm) Between Text "R27" (7.798mm,11.839mm) on Bottom Overlay And Track (8.509mm,11.303mm)(13.589mm,11.303mm) on Bottom Overlay Silk Text to Silk Clearance [0.13mm]
-   Violation between Silk To Silk Clearance Constraint: (Collision < 0.254mm) Between Text "R27" (7.798mm,11.839mm) on Bottom Overlay And Track (8.509mm,11.303mm)(8.509mm,13.843mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]
-   Violation between Silk To Silk Clearance Constraint: (0.006mm < 0.254mm) Between Text "R28" (2.121mm,9.093mm) on Bottom Overlay And Text "R29" (2.616mm,7.973mm) on Bottom Overlay Silk Text to Silk Clearance [0.006mm]
-Rule Violations :21
+Rule Violations :0
 
 Processing Rule : Net Antennae (Tolerance=0mm) (All)
 Rule Violations :0
@@ -198,6 +158,6 @@ Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (Al
 Rule Violations :0
 
 
-Violations Detected : 140
+Violations Detected : 100
 Waived Violations : 0
 Time Elapsed        : 00:00:00
