@@ -1,0 +1,4 @@
+Layer Pairs Export File for PCB: C:\Users\PC\Documents\GitHub\SX1262_scan\SX1262_Scan_altium\SX1262_PCB.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=sx1262_pcb-roundholes.txt|DrillLayers=gtl,g1,g2,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=sx1262_pcb-slotholes.txt|DrillLayers=gtl,g1,g2,gbl
+LayersSetName=Top_Bot_Rect_Holes|DrillFile=sx1262_pcb-rectholes.txt|DrillLayers=gtl,g1,g2,gbl

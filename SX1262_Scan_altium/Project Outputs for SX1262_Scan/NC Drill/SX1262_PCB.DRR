@@ -1,0 +1,24 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: SX1262_PCB.PcbDoc   03.12.2026  18:54:00
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer 1 to Bottom Layer 1
+ASCII RoundHoles File : SX1262_PCB-RoundHoles.TXT
+ASCII SlotHoles File : SX1262_PCB-SlotHoles.TXT
+ASCII RectHoles File : SX1262_PCB-RectHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.25mm (10mil)                                            Round             1141      PTH        2131.99mm (83.94inch)
+T2      0.55mm (22mil)                                            Slot              4         PTH        36.68mm (1.44inch)
+T3      0.7mm (28mil)                                             Round             4         PTH        3.81mm (0.15inch)
+T4      1.04mm (41mil)                                            Round             16        PTH        84.67mm (3.33inch)
+T5      1.1mm (43mil)                                             Round             7         PTH        65.61mm (2.58inch)
+T6      1.3mm (51mil)                                             Round             4         PTH        22.50mm (0.89inch)
+T7      2mm (79mil)                                               Rectangle         2         PTH        24.43mm (0.96inch)
+T8      1.1mm (43mil)                                             Round             2         NPTH       6.50mm (0.26inch)
+T9      2mm (79mil)                                               Round             5         NPTH       205.58mm (8.09inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              1185
+
+Total Processing Time (hh:mm:ss) : 00:00:00

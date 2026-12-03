@@ -1,0 +1,14 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : PCB Document [SX1262_PCB.PcbDoc]
+   Generated File[SX1262_PCB-RoundHoles.TXT]
+   Generated File[SX1262_PCB-SlotHoles.TXT]
+   Generated File[SX1262_PCB-RectHoles.TXT]
+   Generated File[SX1262_PCB.LDP]
+   Generated File[SX1262_PCB.DRR]
+
+
+Files Generated   : 5
+Documents Printed : 0
+
+Finished Output Generation At 18:20:27 On 03.12.2026
