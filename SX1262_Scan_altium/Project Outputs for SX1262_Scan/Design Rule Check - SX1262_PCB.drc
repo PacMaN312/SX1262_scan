@@ -1,7 +1,7 @@
 Protel Design System Design Rule Check
 PCB File : C:\Users\Asus\Documents\GitHub\SX1262_scan\SX1262_Scan_altium\SX1262_PCB.PcbDoc
-Date     : 02.12.2026
-Time     : 23:34:28
+Date     : 03.12.2026
+Time     : 2:55:14
 
 Processing Rule : Clearance Constraint (Gap=0.25mm) (InNetClass('RF50')),(InPolygon)
 Rule Violations :0
@@ -13,107 +13,7 @@ Processing Rule : Short-Circuit Constraint (Allowed=No) (All),(All)
 Rule Violations :0
 
 Processing Rule : Un-Routed Net Constraint ( (All) )
-   Violation between Un-Routed Net Constraint: Net GND Between Pad B1-4(17.682mm,49.227mm) on Top Layer 1 [Unplated] And Pad B1-3(18.132mm,49.227mm) on Top Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad B1-3(18.132mm,49.227mm) on Top Layer 1 [Unplated] And Pad R12-1(20.32mm,47.679mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (14.097mm,49.744mm) from Top Layer 1 to Bottom Layer 1 And Pad B1-4(17.682mm,49.227mm) on Top Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad B2-14(7.394mm,8.989mm) on Bottom Layer 1 [Unplated] And Pad B2-17(7.644mm,7.489mm) on Bottom Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C13-1(5.795mm,8.128mm) on Top Layer 1 And Pad B2-14(7.394mm,8.989mm) on Bottom Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C33-2(6.477mm,11.597mm) on Bottom Layer 1 And Pad B2-14(7.394mm,8.989mm) on Bottom Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad B2-17(7.644mm,7.489mm) on Bottom Layer 1 [Unplated] And Pad B2-5(8.394mm,5.989mm) on Bottom Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad B2-5(8.394mm,5.989mm) on Bottom Layer 1 [Unplated] And Pad B2-4(9.144mm,6.739mm) on Bottom Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad B2-4(9.144mm,6.739mm) on Bottom Layer 1 [Unplated] And Pad C34-1(10.541mm,6.691mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad B2-8(6.894mm,5.989mm) on Bottom Layer 1 [Unplated] And Pad B2-5(8.394mm,5.989mm) on Bottom Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad B2-5(8.394mm,5.989mm) on Bottom Layer 1 [Unplated] And Pad D5-3(9.249mm,3.09mm) on Top Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C35-1(4.953mm,5.802mm) on Bottom Layer 1 And Pad B2-8(6.894mm,5.989mm) on Bottom Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad But1-1(63.574mm,42.037mm) on Top Layer 1 And Pad But1-1(63.574mm,45.787mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad S1-C(61.475mm,31.877mm) on Multi-Layer And Pad But1-1(63.574mm,42.037mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C10-2(24.638mm,27.178mm) on Top Layer 1 And Pad U1-23(26.956mm,25.527mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C3-1(34.671mm,27.432mm) on Top Layer 1 And Pad C11-2(35.56mm,25.948mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C7-1(35.56mm,23.154mm) on Top Layer 1 And Pad C11-2(35.56mm,25.948mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C2-1(29.845mm,30.139mm) on Top Layer 1 And Pad C1-2(31.369mm,30.139mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C1-2(31.369mm,30.139mm) on Top Layer 1 And Pad C3-1(34.671mm,27.432mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C32-2(22.733mm,10.374mm) on Bottom Layer 1 And Pad C12-1(23.956mm,14.224mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C9-2(23.495mm,17.105mm) on Top Layer 1 And Pad C12-1(23.956mm,14.224mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C12-1(23.956mm,14.224mm) on Top Layer 1 And Pad R8-2(29.21mm,14.219mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad D5-3(9.249mm,3.09mm) on Top Layer 1 [Unplated] And Pad C14-1(11.938mm,4.238mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C15-1(21.082mm,4.278mm) on Top Layer 1 And Pad D3-3(27.501mm,3.09mm) on Top Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad D4-3(18.379mm,3.09mm) on Top Layer 1 [Unplated] And Pad C15-1(21.082mm,4.278mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R26-1(20.701mm,8.062mm) on Bottom Layer 1 And Pad C15-1(21.082mm,4.278mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C29-1(28.916mm,3.937mm) on Bottom Layer 1 And Pad C16-1(30.226mm,4.238mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C16-1(30.226mm,4.238mm) on Top Layer 1 And Pad U4-2(32.893mm,3.853mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad D2-3(36.645mm,3.09mm) on Top Layer 1 [Unplated] And Pad C17-1(39.37mm,4.278mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C17-1(39.37mm,4.278mm) on Top Layer 1 And Pad U5-2(42.137mm,5.08mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C18-1(2.667mm,4.024mm) on Top Layer 1 And Pad C35-1(4.953mm,5.802mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C20-1(39.829mm,42.545mm) on Top Layer 1 And Pad C19-1(39.829mm,43.561mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C26-1(38.481mm,43.336mm) on Top Layer 1 And Pad C19-1(39.829mm,43.561mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C21-1(39.829mm,41.529mm) on Top Layer 1 And Pad C20-1(39.829mm,42.545mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C5-1(28.327mm,30.139mm) on Top Layer 1 And Pad C2-1(29.845mm,30.139mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C23-1(46.228mm,48.612mm) on Top Layer 1 And Pad C22-1(47.244mm,48.612mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C27-1(47.117mm,45.114mm) on Top Layer 1 And Pad C22-1(47.244mm,48.612mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C24-1(45.212mm,48.612mm) on Top Layer 1 And Pad C23-1(46.228mm,48.612mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U3-8(43.982mm,46.367mm) on Top Layer 1 And Pad C24-1(45.212mm,48.612mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C26-1(38.481mm,43.336mm) on Top Layer 1 And Pad C25-1(38.862mm,45.241mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R20-2(37.211mm,45.266mm) on Top Layer 1 And Pad C25-1(38.862mm,45.241mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C25-1(38.862mm,45.241mm) on Top Layer 1 And Pad U3-2(41.287mm,45.172mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C28-1(35.346mm,8.001mm) on Bottom Layer 1 And Pad C31-1(37.084mm,5.715mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad D3-3(27.501mm,3.09mm) on Top Layer 1 [Unplated] And Pad C29-1(28.916mm,3.937mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad D1-3(45.778mm,3.09mm) on Top Layer 1 [Unplated] And Pad C30-1(46.482mm,6.444mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C30-1(46.482mm,6.444mm) on Bottom Layer 1 And Pad P1-4(51.562mm,6.223mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R24-1(43.434mm,9.017mm) on Bottom Layer 1 And Pad C30-1(46.482mm,6.444mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad D2-3(36.645mm,3.09mm) on Top Layer 1 [Unplated] And Pad C31-1(37.084mm,5.715mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U4-2(32.893mm,3.853mm) on Bottom Layer 1 And Pad C31-1(37.084mm,5.715mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R26-1(20.701mm,8.062mm) on Bottom Layer 1 And Pad C32-2(22.733mm,10.374mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C33-2(6.477mm,11.597mm) on Bottom Layer 1 And Pad R27-1(7.62mm,14.61mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R28-2(3.49mm,9.271mm) on Bottom Layer 1 And Pad C35-1(4.953mm,5.802mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C4-1(35.56mm,19.01mm) on Top Layer 1 And Pad C7-1(35.56mm,23.154mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C8-2(33.528mm,15.748mm) on Top Layer 1 And Pad C4-1(35.56mm,19.01mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C6-1(26.808mm,30.139mm) on Top Layer 1 And Pad C5-1(28.327mm,30.139mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C6-1(26.808mm,30.139mm) on Top Layer 1 And Pad U1-23(26.956mm,25.527mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U1-8(33.231mm,22.252mm) on Top Layer 1 And Pad C7-1(35.56mm,23.154mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U1-47(31.456mm,17.477mm) on Top Layer 1 And Pad C8-2(33.528mm,15.748mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad C9-2(23.495mm,17.105mm) on Top Layer 1 And Pad U1-35(25.181mm,19.252mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U2-1(21.143mm,16.334mm) on Top Layer 1 And Pad C9-2(23.495mm,17.105mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (8.509mm,49.744mm) from Top Layer 1 to Bottom Layer 1 And Pad D6-2(9.854mm,47.625mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad D7-2(13.97mm,29.412mm) on Bottom Layer 1 And Pad J1-1(15.875mm,34.671mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R22-1(11.303mm,25.974mm) on Bottom Layer 1 And Pad D7-2(13.97mm,29.412mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad J2-1(15.748mm,38.989mm) on Multi-Layer And Pad J1-1(15.875mm,34.671mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (13.589mm,49.363mm) from Top Layer 1 to Bottom Layer 1 And Pad J2-1(15.748mm,38.989mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad S2-3(56.475mm,10.023mm) on Multi-Layer And Pad J4-1(62.992mm,10.795mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R27-1(7.62mm,14.61mm) on Bottom Layer 1 And Pad NTC1-1(11.557mm,14.097mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad P1-4(51.562mm,6.223mm) on Multi-Layer And Pad S2-3(56.475mm,10.023mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R12-1(20.32mm,47.679mm) on Top Layer 1 And Pad R13-2(24.638mm,47.679mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R13-2(24.638mm,47.679mm) on Top Layer 1 And Pad X1-4(27.559mm,46.101mm) on Top Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R14-1(33.02mm,49.548mm) on Top Layer 1 And Pad R15-1(37.338mm,49.603mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad X1-2(30.739mm,47.371mm) on Top Layer 1 [Unplated] And Pad R14-1(33.02mm,49.548mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R19-2(32.893mm,45.139mm) on Top Layer 1 And Pad R20-2(37.211mm,45.266mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad X1-2(30.739mm,47.371mm) on Top Layer 1 [Unplated] And Pad R19-2(32.893mm,45.139mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad USB1-GND(7.366mm,18.656mm) on Bottom Layer 1 [Unplated] And Pad R21-1(11.496mm,19.05mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R21-1(11.496mm,19.05mm) on Bottom Layer 1 And Pad X2-2(15.621mm,16.764mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad USB1-GND(7.366mm,24.976mm) on Bottom Layer 1 [Unplated] And Pad R22-1(11.303mm,25.974mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U5-2(42.137mm,5.08mm) on Bottom Layer 1 And Pad R24-1(43.434mm,9.017mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad USB1-GND(7.366mm,18.656mm) on Bottom Layer 1 [Unplated] And Pad R27-1(7.62mm,14.61mm) on Bottom Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad R8-2(29.21mm,14.219mm) on Top Layer 1 And Pad U1-47(31.456mm,17.477mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad S1-2(46.975mm,34.377mm) on Multi-Layer And Pad S1-SH2(53.975mm,37.577mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad Y2-GND(45.314mm,41.634mm) on Top Layer 1 And Pad S1-2(46.975mm,34.377mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad S1-SH2(53.975mm,37.577mm) on Multi-Layer And Pad S1-C(61.475mm,31.877mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad S1-SH1(53.975mm,26.177mm) on Multi-Layer And Pad S1-SH2(53.975mm,37.577mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad S1-SH1(53.975mm,26.177mm) on Multi-Layer And Pad S2-4(56.475mm,22.523mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U2-3(19.243mm,16.334mm) on Top Layer 1 And Pad U2-1(21.143mm,16.334mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad X2-2(15.621mm,16.764mm) on Bottom Layer 1 And Pad U2-3(19.243mm,16.334mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U3-2(41.287mm,45.172mm) on Top Layer 1 And Pad U3-5(42.787mm,45.172mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U3-20(40.092mm,47.867mm) on Top Layer 1 And Pad U3-25(42.037mm,47.117mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U3-25(42.037mm,47.117mm) on Top Layer 1 And Pad U3-8(43.982mm,46.367mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U3-5(42.787mm,45.172mm) on Top Layer 1 And Pad U3-8(43.982mm,46.367mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad U3-5(42.787mm,45.172mm) on Top Layer 1 And Pad Y2-GND(43.139mm,43.434mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad USB1-GND(2.536mm,16.916mm) on Multi-Layer And Pad USB1-GND(5.536mm,16.916mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad USB1-GND(2.536mm,26.716mm) on Multi-Layer And Pad USB1-GND(5.536mm,26.716mm) on Multi-Layer 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad USB1-GND(5.536mm,16.916mm) on Multi-Layer And Pad USB1-GND(7.366mm,18.656mm) on Bottom Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad USB1-GND(5.536mm,26.716mm) on Multi-Layer And Pad USB1-GND(7.366mm,24.976mm) on Bottom Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad USB1-GND(7.366mm,18.656mm) on Bottom Layer 1 [Unplated] And Pad USB1-GND(7.366mm,24.976mm) on Bottom Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad X1-4(27.559mm,46.101mm) on Top Layer 1 [Unplated] And Pad X1-2(30.739mm,47.371mm) on Top Layer 1 [Unplated] 
-   Violation between Un-Routed Net Constraint: Net GND Between Pad Y2-GND(43.139mm,43.434mm) on Top Layer 1 And Pad Y2-GND(45.314mm,41.634mm) on Top Layer 1 
-   Violation between Un-Routed Net Constraint: Net GND Between Via (8.509mm,52.03mm) from Top Layer 1 to Bottom Layer 1 And Via (13.081mm,52.03mm) from Top Layer 1 to Bottom Layer 1 
-Rule Violations :100
+Rule Violations :0
 
 Processing Rule : Modified Polygon (Allow modified: No), (Allow shelved: No)
 Rule Violations :0
@@ -158,6 +58,6 @@ Processing Rule : Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (Al
 Rule Violations :0
 
 
-Violations Detected : 100
+Violations Detected : 0
 Waived Violations : 0
-Time Elapsed        : 00:00:00
+Time Elapsed        : 00:00:01

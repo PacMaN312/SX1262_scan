@@ -1,0 +1,17 @@
+Added Component: Designator=SMA1(SMA_BWSMA-KE11)
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "Datasheet"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8590456158969360384"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Connector_Type"; Value = "SMA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCPCB Part #"; Value = "C5250058"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "JLCRotOffset"; Value = "-90"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max_Frequency"; Value = "?"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Part Number"; Value = "BWSMA-KE11"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SMD_or_DIP"; Value = "SMD"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "SMD_Horizontal"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Vertical_or_Horizontal"; Value = "Horizontal"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=RF_ANT Pin=SMA1-Common
+Added Pin To Net: NetName=GND Pin=SMA1-GND
+Added Pin To Net: NetName=GND Pin=SMA1-GND
+Added Pin To Net: NetName=GND Pin=SMA1-GND
+Added Pin To Net: NetName=GND Pin=SMA1-GND
+Added Member To Class: ClassName=U_LoRa Member=Component SMA1 SMA
